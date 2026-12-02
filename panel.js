@@ -3,7 +3,8 @@ var BASE='https://cdn.jsdelivr.net/gh/marchielo95-coder/equipo-claude@main/avata
 var EQUIPO=[
  {n:'Claudio',r:'Tareas generales',img:'claudio.png',w:96,ph:'Redacta un correo a BETTER con el avance del reel'},
  {n:'Edit',r:'Video y After',img:'edit.png',w:72,ph:'Arma el After con la carpeta VIDEO BAT CORP, formato 16:9'},
- {n:'Ima',r:'Imágenes',img:'ima.png',w:120,ph:'Opcional: describe la imagen o déjalo vacío para abrir el panel',vacio:'Ima, abre tu panel.'}
+ {n:'Ima',r:'Imágenes',img:'ima.png',w:120,ph:'Opcional: describe la imagen o déjalo vacío para abrir el panel',vacio:'Ima, abre tu panel.'},
+ {n:'Tecno',r:'Tecnoimagen RRSS',img:'tecno.png',w:72,ph:'Carrusel de 6 láminas del Aplio i700, fondo blanco. Te paso los textos.'}
 ];
 var root=document.getElementById('eq');
 var css='.eqc{background:var(--surface-2);border:.5px solid var(--border);border-radius:12px;padding:14px 12px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}.eqc:hover{border-color:var(--border-strong)}.eqc.s{border:2px solid var(--border-accent);padding:12.5px 10.5px}.eqv{height:72px;display:flex;align-items:center}.eqv img{image-rendering:pixelated}.eqn{font-size:15px;font-weight:500;color:var(--text-primary)}.eqr{font-size:12px;color:var(--text-secondary)}';
