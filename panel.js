@@ -5,6 +5,7 @@ var EQUIPO=[
  {n:'Edit',r:'Video y After',img:'edit.png',w:72,ph:'Arma el After con la carpeta VIDEO BAT CORP, formato 16:9'},
  {n:'Ima',r:'Imágenes',img:'ima.png',w:120,ph:'Opcional: describe la imagen o déjalo vacío para abrir el panel',vacio:'Ima, abre tu panel.'},
  {n:'Tecno',r:'Tecnoimagen RRSS',img:'tecno.png',w:72,ph:'Carrusel de 6 láminas del Aplio i700, fondo blanco. Te paso los textos.'},
+ {n:'Riply',r:'TikToks Ripley',img:'riply.png',w:72,ph:'TikTok con la carpeta RIPLEY SHORTS, mood juvenil y rápido. Música pop urbana sin voz.'},
  {n:'Tridi',r:'Modelos 3D',img:'tridi.png',w:104,liso:1,ph:'Un gancho de pared para audífonos que aguante 300 g. Te paso un boceto.'}
 ];
 var root=document.getElementById('eq');
