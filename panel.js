@@ -7,7 +7,8 @@ var EQUIPO=[
  {n:'Tecno',r:'Tecnoimagen RRSS',img:'tecno.png',w:72,ph:'Carrusel de 6 láminas del Aplio i700, fondo blanco. Te paso los textos.'},
  {n:'Riply',r:'TikToks Ripley',img:'riply.png',w:72,ph:'TikTok con la carpeta RIPLEY SHORTS, mood juvenil y rápido. Música pop urbana sin voz.'},
  {n:'Tridi',r:'Modelos 3D',img:'tridi.png',w:104,liso:1,ph:'Un gancho de pared para audífonos que aguante 300 g. Te paso un boceto.'},
- {n:'Ilus',r:'Illustrator',img:'ilus.png',w:96,ph:'Cambia las fechas del afiche AFICHE_PROMO.ai, te paso los textos nuevos'}
+ {n:'Ilus',r:'Illustrator',img:'ilus.png',w:96,ph:'Cambia las fechas del afiche AFICHE_PROMO.ai, te paso los textos nuevos'},
+ {n:'Rocky',r:'Johnny Rockets',img:'rocky.png',w:78,ph:'Post para Instagram de los shakes, fondo rojo con starburst. Te paso la foto y los textos.'}
 ];
 var root=document.getElementById('eq');
 var css='.eqc{background:var(--surface-2);border:.5px solid var(--border);border-radius:12px;padding:14px 12px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}.eqc:hover{border-color:var(--border-strong)}.eqc.s{border:2px solid var(--border-accent);padding:12.5px 10.5px}.eqv{height:72px;display:flex;align-items:center}.eqv img{image-rendering:pixelated}.eqn{font-size:15px;font-weight:500;color:var(--text-primary)}.eqr{font-size:12px;color:var(--text-secondary)}';
